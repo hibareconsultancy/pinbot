@@ -1,0 +1,33 @@
+# ---- Pinterest Auto Poster config ----
+interval_minutes: 12        # har account ka gap (min)
+max_pins_per_day: 60        # safety cap per account (Pinterest spam se bachne ke liye). 12 min = max 120/din
+video_ratio: 0.5            # 0.5 = aadhe pins video, aadhe photo
+disclosure: true            # affiliate link ka disclosure description me (FTC/Pinterest rule)
+trend_cache_hours: 6
+
+# Har account ka token GitHub Secret me hota hai (env var ka naam yahan likho)
+accounts:
+  - name: acc1
+    market: IN              # IN -> INR products, India trends
+    token_env: PINTEREST_TOKEN_1
+  - name: acc2
+    market: IN
+    token_env: PINTEREST_TOKEN_2
+  - name: acc3
+    market: US
+    token_env: PINTEREST_TOKEN_3
+  - name: acc4
+    market: US
+    token_env: PINTEREST_TOKEN_4
+  - name: acc5
+    market: US
+    token_env: PINTEREST_TOKEN_5
+
+# category -> trends seed keywords + board name (SEO friendly)
+categories:
+  fashion:   {seeds: ["women fashion", "kurti", "dress"],        board: "Women's Fashion Trends"}
+  beauty:    {seeds: ["skincare", "makeup", "lipstick"],         board: "Beauty & Skincare Must Haves"}
+  jewellery: {seeds: ["earrings", "necklace", "women jewellery"], board: "Jewellery Ideas"}
+  bags:      {seeds: ["handbag", "tote bag", "sling bag"],       board: "Trending Handbags"}
+  footwear:  {seeds: ["women sandals", "heels", "sneakers women"], board: "Women's Footwear"}
+  homedecor: {seeds: ["home decor", "wall decor", "candles"],    board: "Home Decor Ideas"}

@@ -1,0 +1,13 @@
+id,title,category,market,link,price,images
+P001,Floral Maxi Dress for Women,fashion,IN,https://example.com/p1,799,samples/p1_0.jpg|samples/p1_1.jpg|samples/p1_2.jpg
+P002,Vitamin C Face Serum for Women,beauty,IN,https://example.com/p2,799,samples/p2_0.jpg|samples/p2_1.jpg|samples/p2_2.jpg
+P003,Gold Plated Earrings for Women,jewellery,IN,https://example.com/p3,799,samples/p3_0.jpg|samples/p3_1.jpg|samples/p3_2.jpg
+P004,Leather Tote Handbag for Women,bags,IN,https://example.com/p4,799,samples/p4_0.jpg|samples/p4_1.jpg|samples/p4_2.jpg
+P005,Block Heel Sandals for Women,footwear,IN,https://example.com/p5,799,samples/p5_0.jpg|samples/p5_1.jpg|samples/p5_2.jpg
+P006,Scented Soy Candle Set for Women,homedecor,IN,https://example.com/p6,799,samples/p6_0.jpg|samples/p6_1.jpg|samples/p6_2.jpg
+P007,Floral Maxi Dress for Women,fashion,US,https://example.com/p7,24,samples/p7_0.jpg|samples/p7_1.jpg|samples/p7_2.jpg
+P008,Vitamin C Face Serum for Women,beauty,US,https://example.com/p8,24,samples/p8_0.jpg|samples/p8_1.jpg|samples/p8_2.jpg
+P009,Gold Plated Earrings for Women,jewellery,US,https://example.com/p9,24,samples/p9_0.jpg|samples/p9_1.jpg|samples/p9_2.jpg
+P010,Leather Tote Handbag for Women,bags,US,https://example.com/p10,24,samples/p10_0.jpg|samples/p10_1.jpg|samples/p10_2.jpg
+P011,Block Heel Sandals for Women,footwear,US,https://example.com/p11,24,samples/p11_0.jpg|samples/p11_1.jpg|samples/p11_2.jpg
+P012,Scented Soy Candle Set for Women,homedecor,US,https://example.com/p12,24,samples/p12_0.jpg|samples/p12_1.jpg|samples/p12_2.jpg
