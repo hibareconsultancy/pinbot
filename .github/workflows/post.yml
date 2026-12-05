@@ -1,0 +1,28 @@
+name: pinterest-autopost
+on:
+  schedule:
+    - cron: "*/6 * * * *"     # har 6 min check; script har account ko 12 min gap pe post karti hai
+  workflow_dispatch:
+concurrency: {group: pinbot, cancel-in-progress: false}
+permissions: {contents: write}
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install -r requirements.txt && sudo apt-get install -y -q ffmpeg fonts-dejavu-core
+      - run: python run.py
+        env:
+          PINTEREST_TOKEN_1: ${{ secrets.PINTEREST_TOKEN_1 }}
+          PINTEREST_TOKEN_2: ${{ secrets.PINTEREST_TOKEN_2 }}
+          PINTEREST_TOKEN_3: ${{ secrets.PINTEREST_TOKEN_3 }}
+          PINTEREST_TOKEN_4: ${{ secrets.PINTEREST_TOKEN_4 }}
+          PINTEREST_TOKEN_5: ${{ secrets.PINTEREST_TOKEN_5 }}
+          PINTEREST_API_BASE: ${{ vars.PINTEREST_API_BASE || 'https://api.pinterest.com/v5' }}
+      - name: save state (dedupe + timing)
+        run: |
+          git config user.name "pinbot"; git config user.email "bot@users.noreply.github.com"
+          git add state.json && (git commit -m "state" && git push) || true
