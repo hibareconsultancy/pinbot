@@ -65,6 +65,14 @@
     "gold set for women",
     "gold necklace for women"
    ]
+  },
+  "IN:bags": {
+   "t": 1796477335.585207,
+   "kw": [
+    "handbag",
+    "tote bag",
+    "sling bag"
+   ]
   }
  }
 }
