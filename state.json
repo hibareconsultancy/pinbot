@@ -3,31 +3,31 @@
   "acc1": {
    "posted": [],
    "last": null,
-   "day": "2026-12-31",
+   "day": "2027-01-01",
    "count": 0
   },
   "acc2": {
    "posted": [],
    "last": null,
-   "day": "2026-12-31",
+   "day": "2027-01-01",
    "count": 0
   },
   "acc3": {
    "posted": [],
    "last": null,
-   "day": "2026-12-31",
+   "day": "2027-01-01",
    "count": 0
   },
   "acc4": {
    "posted": [],
    "last": null,
-   "day": "2026-12-31",
+   "day": "2027-01-01",
    "count": 0
   },
   "acc5": {
    "posted": [],
    "last": null,
-   "day": "2026-12-31",
+   "day": "2027-01-01",
    "count": 0
   }
  },
@@ -119,37 +119,39 @@
    ]
   },
   "IN:footwear": {
-   "t": 1798731555.9334939,
+   "t": 1798762090.2572536,
    "kw": [
-    "sparx sandals for women",
+    "liberty sandals for women",
     "sandals for women",
-    "women heels sandals",
-    "sandals for women heels",
-    "heels for women",
+    "women sandals heels",
+    "sandals heels for women",
     "women flat sandals",
     "heel sandals for women",
-    "sandals for women flat",
+    "flat sandals for women",
     "bata women sandals",
+    "crocs sandals women",
     "adaptique convertible heels",
     "convertible heels",
     "adaptique heels price",
     "adaptique heels",
+    "luna blu heels",
     "women heels",
+    "heels for women",
     "black heels",
     "high heels",
-    "ysl",
-    "ysl heels",
     "heels shoes",
+    "ysl heels",
     "block heels",
+    "heels boots",
     "new balance 9060",
     "sneakers for women",
-    "shoes women sneakers",
-    "women shoes",
     "shoes",
-    "shoes for women",
+    "women shoes sneakers",
+    "shoes women",
     "sneakers shoes for women",
-    "puma women sneakers",
-    "nike women sneakers"
+    "shoes for women",
+    "women puma sneakers",
+    "puma"
    ]
   },
   "IN:beauty": {
